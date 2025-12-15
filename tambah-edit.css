@@ -1,0 +1,148 @@
+*{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    height: 40px;
+    width: auto;
+    background-color: rgb(21, 21, 50);
+    /* border-radius: 30px; */
+    align-items: center;
+    padding: 20px;
+    color: white;
+}
+
+.profile-pict{
+    border-radius: 50%;
+}
+.container{
+    background-color: white;
+}
+
+.nav-todo{
+    list-style: none;
+    text-decoration: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-todo a{
+    display: flex;
+    color: white;
+    list-style: none;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.512);
+    border-radius: 8px;
+}
+
+.nav-todo a:hover{
+    background-color: rgb(43, 43, 103);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.nav-todo li{
+    position: relative;
+}
+
+.profile-logout{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.btn-logout{
+    padding: 10px;
+    height: 45px;
+    width: 80px;
+    border-radius: 10px;
+    background-color: rgb(246, 30, 30);
+    border: none;
+}
+
+.btn-logout a{
+    color: white;
+    list-style: none;
+    text-decoration: none;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+form{
+    background-color: rgb(197, 197, 197);
+    height: 100%;
+    width: 260px;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    margin: 50px;
+    border-radius: 20px;
+}
+
+.title-form{
+    font-size: 25px;
+    color: rgb(105, 105, 105);
+    text-align: center;
+}
+
+input, select{
+    height: 30px;
+    width: 250px;
+    border-radius: 8px;
+    border: none;
+}
+
+textarea{
+    width: 250px;
+    border-radius: 10px;
+    border: none;
+}
+
+.sub-btn{
+    height: 35px;
+    width: 80px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: green;
+    color: white;
+}
+
+.batal-btn{
+    height: 35px;
+    width: 80px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(231, 2, 2);
+    color: white;
+}
+
+.batal-btn a{
+    text-decoration: none;
+    color: white;
+}
+
+.sub-btn:hover{
+    background-color: rgb(2, 88, 2);
+}
+
+.batal-btn:hover{
+    background-color: rgb(153, 0, 0);
+}
